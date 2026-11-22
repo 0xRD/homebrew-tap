@@ -35,6 +35,6 @@ cask "dyogene" do
     upgrades.
 
     The `dyogene` command (metadata only, it never deletes) is linked for the
-    Claude skill: see the README to install it.
+    Claude skill. macOS stops it until the app has been allowed once.
   EOS
 end
