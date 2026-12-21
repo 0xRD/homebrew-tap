@@ -1,10 +1,10 @@
 cask "gustave" do
-  version "0.1.6"
-  sha256 "cf210fd4d6d9297ef07cb78701bae6a1f9fc6dec5600d8000636586c3c318446"
+  version "0.1.7"
+  sha256 "156ae6e264ada1a6e62fff5dae79a1c7542f82a722f324e790b2aa9c2f1cf917"
 
   url "https://github.com/0xRD/gustave/releases/download/v#{version}/Gustave-#{version}-macOS.zip"
   name "Gustave"
-  desc "Dock window list, Option+Tab window switcher and per-device scroll inversion"
+  desc "Dock window list, Option+Tab switcher, per-device scroll inversion, plain paste"
   homepage "https://github.com/0xRD/gustave"
 
   livecheck do
