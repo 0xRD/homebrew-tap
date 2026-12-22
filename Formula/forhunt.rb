@@ -7,19 +7,19 @@ class Forhunt < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.0/forhunt-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "31f47a310418b83100a4e26b3742fbfddc897bf1cfba1e83c9e08a95ee2451b6"
+      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.1/forhunt-0.9.1-aarch64-apple-darwin.tar.gz"
+      sha256 "b2eba3e81a5eecd5ad70430f33a23efebdb2409d5fcd6ff070c5ce1b0010c057"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.0/forhunt-0.9.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "be575255efab63f2c24f98dcdc01c81ff760597612f1cf6e3a9c456a5da13256"
+      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.1/forhunt-0.9.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7e7c2df85dc683ce1d8d57a5d913cc3538b7177f780aa4cd2dd0dd00158c1d93"
     end
     on_intel do
-      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.0/forhunt-0.9.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "caae02d191c09a7b09605987cb57d4a34096f134a1282f7d731483964e679f0a"
+      url "https://github.com/0xRD/forensic-hunter/releases/download/v0.9.1/forhunt-0.9.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2d41fd832661b7012bee8ca02b7ccc44d43abde07016b8582d48b22ddc44be39"
     end
   end
 
