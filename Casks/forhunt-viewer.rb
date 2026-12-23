@@ -1,6 +1,6 @@
 cask "forhunt-viewer" do
-  version "0.11.0"
-  sha256 "bbda4e83e824328263131673060f4649ac4876a94020319cdb8a59d287d206d3"
+  version "0.13.1"
+  sha256 "285964d1ae981e0bb8b3eb697aea57a6839a6b1e3b637bfeff46378c9ba0aa7b"
 
   url "https://github.com/0xRD/forhunt-viewer/releases/download/v#{version}/forhunt-viewer-#{version}-macos-arm64.dmg"
   name "forhunt-viewer"
