@@ -1,6 +1,6 @@
 cask "gustave" do
-  version "0.1.8"
-  sha256 "1567b767c0761598e2fd55ae60fe67cfc7946f84c49728f4491602a19b6f1040"
+  version "0.1.9"
+  sha256 "781b1cfb641b5e23219781b94985c920edb62e14599cd34eeafbcbece0df767d"
 
   url "https://github.com/0xRD/gustave/releases/download/v#{version}/Gustave-#{version}-macOS.zip"
   name "Gustave"
