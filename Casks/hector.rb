@@ -1,6 +1,6 @@
 cask "hector" do
-  version "0.6.0"
-  sha256 "ef2698397e9e76c77699004618d638322038f16938d85ea453f06c1b0f3364c8"
+  version "0.6.1"
+  sha256 "4c9cbf7f5c192e7e97c4d2756d3266a013ec92abe5f28665baa44609b46e22e0"
 
   url "https://github.com/0xRD/hector/releases/download/v#{version}/Hector-#{version}-macOS.zip"
   name "Hector"
