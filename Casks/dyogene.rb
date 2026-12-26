@@ -1,6 +1,6 @@
 cask "dyogene" do
-  version "0.1.0"
-  sha256 "001f0228e274ac58af4a8ec5ed03e071ec1a8de44379420b1cd53981926ba7e5"
+  version "0.2.0"
+  sha256 "618ea67da62e554dd8b5a7ac53ddc0059ab0fe29c5dfc6a8d2d5a23a66a3f0b8"
 
   url "https://github.com/0xRD/dyogene/releases/download/v#{version}/Dyogene-#{version}-macOS.zip"
   name "Dyogène"
@@ -29,10 +29,10 @@ cask "dyogene" do
     Dyogène is not notarized by Apple. On first launch macOS blocks it: open
     System Settings > Privacy & Security and click "Open Anyway" next to Dyogène.
 
-    Full Disk Access is optional. Without it, folders macOS protects (Mail,
-    Messages, other apps' data) are skipped and counted as not seen. Releases
-    are signed with the same certificate, so the permission carries over to
-    upgrades.
+    Access to the folders macOS protects (Mail, Messages, other apps' data) is
+    optional: single folders from macOS 27.3, Full Disk Access before. Dyogène
+    says which ones are worth it. Releases are signed with the same certificate,
+    so the permission carries over to upgrades.
 
     The `dyogene` command (metadata only, it never deletes) is linked for the
     Claude skill. macOS stops it until the app has been allowed once.

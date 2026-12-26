@@ -1,6 +1,6 @@
 cask "gustave" do
-  version "0.1.7"
-  sha256 "156ae6e264ada1a6e62fff5dae79a1c7542f82a722f324e790b2aa9c2f1cf917"
+  version "0.1.8"
+  sha256 "1567b767c0761598e2fd55ae60fe67cfc7946f84c49728f4491602a19b6f1040"
 
   url "https://github.com/0xRD/gustave/releases/download/v#{version}/Gustave-#{version}-macOS.zip"
   name "Gustave"
@@ -25,8 +25,9 @@ cask "gustave" do
     Gustave is not notarized by Apple. On first launch macOS blocks it: open
     System Settings > Privacy & Security and click "Open Anyway" next to Gustave.
 
-    Then grant Accessibility when Gustave asks. Releases are signed with the
-    same certificate, so the permission carries over to upgrades.
+    Then allow the apps Gustave may control (macOS 27.3 and later), or grant
+    Accessibility (before). Releases are signed with the same certificate, so
+    the permission carries over to upgrades.
 
     If "Open at login" is on, turn it off in Gustave before uninstalling.
   EOS
